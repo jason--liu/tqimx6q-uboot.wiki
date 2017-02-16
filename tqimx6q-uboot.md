@@ -7,3 +7,4 @@ Welcome to the tqimx6q-uboot wiki!
 > mmc read 0x12000000 0x800 0x4000;mmc read 0x18000000 0x5000 0xc8;bootz 0x12000000 - 0x18000000
 
 其中/dev/mmcblk1p1对应板子的SD卡上的文件系统。
+但u-boot还有个问题，网络不通，我比较喜欢用网络的方式来调后面的内核驱动，所以争取尽快把u-boot网络调通。
